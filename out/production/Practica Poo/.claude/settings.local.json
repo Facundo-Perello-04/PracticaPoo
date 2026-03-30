@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(javac Entrenamiento.java Main.java)",
+      "Bash(java Main)"
+    ]
+  }
+}
